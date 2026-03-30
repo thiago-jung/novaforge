@@ -1,0 +1,53 @@
+/**
+ * NovaForge Business Card — Print Styles
+ * Adicionar em globals.css ou importar como módulo CSS.
+ *
+ * ISO 7810 ID-1: 85.6 × 54 mm
+ * Sangria: 3 mm em cada lado → área total: 91.6 × 60 mm
+ */
+
+@media print {
+  /* ocultar tudo exceto o cartão */
+  body > *:not([data-print-card]) {
+    display: none !important;
+  }
+
+  [data-print-card] {
+    display: block !important;
+  }
+
+  @page {
+    size: 91.6mm 60mm;
+    margin: 0;
+  }
+
+  /* wrapper de sangria */
+  .print-card-wrapper {
+    width: 91.6mm;
+    height: 60mm;
+    padding: 3mm;
+    background: #05060a;
+    color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* frente do cartão */
+  .print-card-front {
+    width: 85.6mm;
+    height: 54mm;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ocultar verso e botões na impressão */
+  .print-hide {
+    display: none !important;
+  }
+
+  /* garantir cores */
+  .text-cyan  { color: #00E5FF !important; }
+  .text-magma { color: #FF6B1A !important; }
+  .bg-void    { background-color: #05060A !important; }
+  .border-hull { border-color: #2C3240 !important; }
+}

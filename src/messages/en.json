@@ -1,0 +1,626 @@
+{
+  "sys": {
+    "tag": "NOVAFORGE // SYS_ACTIVE",
+    "version": "v4.7.2",
+    "buildId": "NF-ORB-2387",
+    "sector": "ASTEROID BELT // SECTOR-7G",
+    "clearance": "CLEARANCE: CONTRACTOR",
+    "status": {
+      "online": "OPERATIONAL",
+      "standby": "STANDBY",
+      "critical": "CRITICAL",
+      "offline": "OFFLINE"
+    },
+    "loading": "INITIALIZING TELEMETRY...",
+    "skipToContent": "Skip to content"
+  },
+
+  "nav": {
+    "logo": "NOVAFORGE",
+    "logoSub": "EXTRAPLANETARY INDUSTRIES",
+    "links": {
+      "capabilities": "Capabilities",
+      "materials": "Materials",
+      "process": "Process",
+      "certifications": "Certifications",
+      "contact": "Contact"
+    },
+    "cta": "Request Specifications",
+    "mobileMenuOpen": "Open navigation menu",
+    "mobileMenuClose": "Close navigation menu"
+  },
+
+  "hero": {
+    "sysTag": "MISSION IN PROGRESS",
+    "missionId": "MISSION // NF-2387-DELTA",
+    "headline": "Precision Orbital Forging in the Belt",
+    "headlineSub": "High-tolerance machining in microgravity environments for mission-critical components.",
+    "readouts": {
+      "altitude": {
+        "label": "ORBITAL ALTITUDE",
+        "value": "327,000 km",
+        "unit": "km"
+      },
+      "temp": {
+        "label": "OPERATING RANGE",
+        "value": "4 – 1,873 K",
+        "unit": "K"
+      },
+      "tolerance": {
+        "label": "MAX. TOLERANCE",
+        "value": "±0.50 μm",
+        "unit": "μm"
+      },
+      "tensile": {
+        "label": "TENSILE STRENGTH",
+        "value": "2,400 MPa",
+        "unit": "MPa"
+      }
+    },
+    "cta": {
+      "primary": "Validate Specifications",
+      "secondary": "View Capabilities"
+    },
+    "canvas": {
+      "alt": "Wireframe visualization of orbital forging component — WebGL rendering loading",
+      "loading": "RENDERING 3D MODEL..."
+    }
+  },
+
+  "capabilities": {
+    "sysTag": "MODULE // CAP-001",
+    "label": "Operational Capabilities",
+    "headline": "Component engineering where the margin for error is zero",
+    "description": "Operating 327,000 km from any repair center, every part produced by NovaForge is designed and machined with tolerance redundancy and complete batch traceability.",
+    "items": {
+      "forging": {
+        "id": "CAP-01",
+        "title": "High-Pressure Orbital Forging",
+        "description": "Forging processes in microgravity environments eliminate residual stress gradients. Components achieve up to 2,400 MPa tensile strength with isotropic microstructure.",
+        "specs": {
+          "pressure": "480 MPa",
+          "temp": "1,450 K",
+          "cycleTime": "38 min/batch"
+        }
+      },
+      "machining": {
+        "id": "CAP-02",
+        "title": "Submicron Precision Machining",
+        "description": "7-axis CNC machining centers with active thermal compensation. Tolerances of ±0.5 μm maintained by real-time laser feedback systems.",
+        "specs": {
+          "tolerance": "±0.50 μm",
+          "surfaceFinish": "Ra 0.04 μm",
+          "axes": "7 axes"
+        }
+      },
+      "inspection": {
+        "id": "CAP-03",
+        "title": "X-Ray Tomography Inspection",
+        "description": "Full volumetric scan of every critical part before dispatch. Internal defect detection at 2 μm resolution with no contact or contamination risk.",
+        "specs": {
+          "resolution": "2 μm",
+          "coverage": "100% of parts",
+          "dataRetention": "25 years"
+        }
+      },
+      "alloys": {
+        "id": "CAP-04",
+        "title": "Exotic Alloy Processing",
+        "description": "Native capability to process tungsten alloys, Inconel 718, Grade 5 titanium, and rhenium-molybdenum alloys sourced in situ from the Belt.",
+        "specs": {
+          "materials": "14 certified alloys",
+          "maxMeltTemp": "3,422 K (W)",
+          "purity": "99.97%"
+        }
+      }
+    }
+  },
+
+  "materials": {
+    "sysTag": "MODULE // MAT-002",
+    "label": "Materials Library",
+    "headline": "14 certified alloys for vacuum and radiation environments",
+    "description": "Each material is qualified under ISO 19443 protocols adapted for extraplanetary operation. Full traceability from ore origin to dispatch certificate.",
+    "table": {
+      "headers": {
+        "material": "MATERIAL",
+        "tensile": "TENSILE (MPa)",
+        "tempMax": "MAX. TEMP (K)",
+        "density": "DENSITY (g/cm³)",
+        "status": "STATUS"
+      },
+      "items": [
+        {
+          "id": "MAT-001",
+          "name": "Inconel 718",
+          "tensile": "1,375",
+          "tempMax": "1,089",
+          "density": "8.19",
+          "status": "IN STOCK"
+        },
+        {
+          "id": "MAT-002",
+          "name": "Titanium Ti-6Al-4V",
+          "tensile": "1,100",
+          "tempMax": "873",
+          "density": "4.43",
+          "status": "IN STOCK"
+        },
+        {
+          "id": "MAT-003",
+          "name": "Pure Tungsten",
+          "tensile": "2,400",
+          "tempMax": "3,422",
+          "density": "19.30",
+          "status": "IN STOCK"
+        },
+        {
+          "id": "MAT-004",
+          "name": "Rhenium-Molybdenum",
+          "tensile": "1,800",
+          "tempMax": "2,890",
+          "density": "18.70",
+          "status": "ON DEMAND"
+        },
+        {
+          "id": "MAT-005",
+          "name": "Maraging Steel 350",
+          "tensile": "2,400",
+          "tempMax": "723",
+          "density": "8.00",
+          "status": "IN STOCK"
+        },
+        {
+          "id": "MAT-006",
+          "name": "Beryllium Oxide",
+          "tensile": "890",
+          "tempMax": "2,725",
+          "density": "3.01",
+          "status": "RESTRICTED"
+        }
+      ],
+      "footerNote": "Strength data at room temperature (293 K). Refer to full datasheet for properties at service temperature."
+    }
+  },
+
+  "process": {
+    "sysTag": "MODULE // PROC-003",
+    "label": "Manufacturing Protocol",
+    "headline": "From specification to dispatch: a 6-phase protocol with zero mission failure",
+    "description": "Each manufacturing order generates a complete Digital Mission Dossier — phase traceability, operator signatures, process parameters, and inspection reports.",
+    "phases": {
+      "p01": {
+        "id": "PHASE-01",
+        "title": "Specification Validation",
+        "description": "Drawing review with GD&T tolerances. Finite element analysis for declared mission loads. Material availability confirmation.",
+        "duration": "24–72 h",
+        "output": "SPEC-LOCK issued"
+      },
+      "p02": {
+        "id": "PHASE-02",
+        "title": "Material Qualification",
+        "description": "Heat certified samples by chemical composition (spectrometry) and mechanical properties (tensile, hardness, Charpy impact).",
+        "duration": "12–48 h",
+        "output": "Heat Certificate"
+      },
+      "p03": {
+        "id": "PHASE-03",
+        "title": "Forging and Heat Treatment",
+        "description": "Orbital forging with temperature and pressure parameters monitored by real-time telemetry. Full thermal cycle log archived.",
+        "duration": "2–96 h",
+        "output": "Blank part + Forging Log"
+      },
+      "p04": {
+        "id": "PHASE-04",
+        "title": "Precision Machining",
+        "description": "7-axis CNC with active thermal compensation. In-process inspection every 10 μm removed in critical areas.",
+        "duration": "4–240 h",
+        "output": "Machined part + CMM Report"
+      },
+      "p05": {
+        "id": "PHASE-05",
+        "title": "Final Inspection and NDT",
+        "description": "Volumetric X-ray tomography, magnetic particle inspection, and fluorescent penetrant testing. Zero admissible defects on Class A parts.",
+        "duration": "8–32 h",
+        "output": "NDT Report + Final Approval"
+      },
+      "p06": {
+        "id": "PHASE-06",
+        "title": "Packaging and Orbital Dispatch",
+        "description": "Vacuum packaging with argon atmosphere. Complete sealed mission documentation. Cargo tracking until confirmed delivery.",
+        "duration": "4–16 h",
+        "output": "Digital Mission Dossier"
+      }
+    }
+  },
+
+  "certifications": {
+    "sysTag": "MODULE // CERT-004",
+    "label": "Certifications and Standards",
+    "headline": "Qualifications that define the standard for operations beyond low orbit",
+    "description": "NovaForge operates under the most stringent set of quality standards for space manufacturing, with annual audits by independent bodies.",
+    "items": {
+      "iso9001": {
+        "id": "CERT-001",
+        "code": "ISO 9001:2015",
+        "title": "Quality Management System",
+        "scope": "Orbital manufacturing of structural and propulsion components",
+        "issuer": "Bureau Veritas",
+        "validUntil": "2026-11"
+      },
+      "iso19443": {
+        "id": "CERT-002",
+        "code": "ISO 19443:2018",
+        "title": "QMS for Nuclear and Space Supply Chain",
+        "scope": "Materials and processes for radiation and vacuum environments",
+        "issuer": "TÜV Rheinland",
+        "validUntil": "2025-08"
+      },
+      "as9100": {
+        "id": "CERT-003",
+        "code": "AS9100 Rev.D",
+        "title": "Aerospace Industry Quality",
+        "scope": "Design, development, and manufacturing of flight components",
+        "issuer": "DNV GL",
+        "validUntil": "2026-03"
+      },
+      "nadcap": {
+        "id": "CERT-004",
+        "code": "NADCAP",
+        "title": "Aerospace Special Processes",
+        "scope": "Heat treatment, welding, and non-destructive testing",
+        "issuer": "Performance Review Institute",
+        "validUntil": "2025-12"
+      }
+    },
+    "validUntilLabel": "Valid until",
+    "issuedByLabel": "Issued by",
+    "downloadLabel": "Download Certificate",
+    "auditNote": "All certifications are verifiable through the issuing bodies' portals. Authenticated copies available upon request."
+  },
+
+  "metrics": {
+    "sysTag": "TELEMETRY // OPERATIONAL",
+    "label": "Real-Time Operation Data",
+    "items": {
+      "uptime": {
+        "label": "PRODUCTIVE UPTIME",
+        "value": "99.7",
+        "unit": "%",
+        "note": "Last 36 months"
+      },
+      "batchesDelivered": {
+        "label": "BATCHES DELIVERED",
+        "value": "4,218",
+        "unit": "batches",
+        "note": "Zero mission failure"
+      },
+      "toleranceAchieved": {
+        "label": "TOLERANCE ACHIEVED",
+        "value": "±0.50",
+        "unit": "μm",
+        "note": "Production average"
+      },
+      "defectRate": {
+        "label": "DEFECT RATE",
+        "value": "0.003",
+        "unit": "%",
+        "note": "Below NADCAP limit"
+      },
+      "materialsProcessed": {
+        "label": "ALLOYS PROCESSED",
+        "value": "14",
+        "unit": "types",
+        "note": "All certified"
+      },
+      "orbitalAltitude": {
+        "label": "OPERATING ALTITUDE",
+        "value": "327,000",
+        "unit": "km",
+        "note": "Asteroid Belt"
+      }
+    }
+  },
+
+  "contact": {
+    "sysTag": "MODULE // COM-005",
+    "label": "Communication Channel",
+    "headline": "Initiate technical specification request",
+    "description": "For projects with mission-critical requirements. Average initial technical response time: 4 hours on business days. Briefing meetings available via secure videoconference.",
+    "form": {
+      "fields": {
+        "company": {
+          "label": "ORGANIZATION",
+          "placeholder": "Company or agency designation"
+        },
+        "name": {
+          "label": "RESPONSIBLE OPERATOR",
+          "placeholder": "Full name"
+        },
+        "email": {
+          "label": "COMMUNICATION ADDRESS",
+          "placeholder": "email@organization.com"
+        },
+        "projectType": {
+          "label": "MISSION TYPE",
+          "placeholder": "Select category",
+          "options": {
+            "structural": "Structural Component",
+            "propulsion": "Propulsion System",
+            "thermal": "Thermal Management",
+            "precision": "Optics / Precision",
+            "other": "Other — specify"
+          }
+        },
+        "urgency": {
+          "label": "PRIORITY",
+          "options": {
+            "standard": "STANDARD // 30–90 days",
+            "priority": "PRIORITY // 15–30 days",
+            "critical": "CRITICAL // < 15 days"
+          }
+        },
+        "message": {
+          "label": "PRELIMINARY SPECIFICATION",
+          "placeholder": "Describe material, tolerances, quantity, and service conditions..."
+        }
+      },
+      "submit": "Transmit Request",
+      "submitting": "TRANSMITTING...",
+      "successTitle": "REQUEST RECEIVED",
+      "successMessage": "Tracking ID issued. Technical response within 4 hours.",
+      "errorMessage": "Transmission failed. Check connection and try again."
+    },
+    "channels": {
+      "commsLabel": "ALTERNATIVE CHANNELS",
+      "email": "ops@novaforge.space",
+      "freq": "SECURE FREQ. // Channel 7-Delta",
+      "responseTime": "Response within 4 h (business days)"
+    }
+  },
+
+  "footer": {
+    "brand": "NOVAFORGE",
+    "brandSub": "EXTRAPLANETARY INDUSTRIES",
+    "tagline": "Precision forging and machining where the margin for error is zero.",
+    "sysStatus": "ALL SYSTEMS OPERATIONAL",
+    "coordinates": "ASTEROID BELT // SECTOR-7G // NODE-003",
+    "links": {
+      "privacy": "Privacy",
+      "terms": "Terms of Use",
+      "quality": "Quality Policy",
+      "safety": "Safety Protocol"
+    },
+    "copyright": "© 2387 NovaForge Extraplanetary Industries. All rights reserved.",
+    "isoNote": "ISO 9001 Certified · AS9100 Rev.D · NADCAP"
+  },
+
+  "errors": {
+    "404": {
+      "code": "ERR-404",
+      "title": "SECTOR NOT FOUND",
+      "description": "The requested node is not mapped in this quadrant. Verify coordinates and try again.",
+      "cta": "Return to Dashboard"
+    },
+    "500": {
+      "code": "ERR-500",
+      "title": "SYSTEM FAILURE",
+      "description": "Anomaly detected in response module. Technical team notified. Awaiting automatic restart.",
+      "cta": "Try Again"
+    }
+  },
+
+  "a11y": {
+    "openNavMenu": "Open navigation menu",
+    "closeNavMenu": "Close navigation menu",
+    "langSwitch": "Switch language to Portuguese",
+    "scrollDown": "Scroll to next section",
+    "externalLink": "Opens in new tab",
+    "loading": "Loading content",
+    "statusOnline": "System operational",
+    "statusOffline": "System offline"
+  },
+
+  "services": {
+    "meta": {
+      "title": "Precision Machining Services | NovaForge Extraplanetary Industries",
+      "description": "CNC Turning, 5-Axis Milling, Grinding and EDM with tolerances down to ±0.001 mm for orbital mission-critical components."
+    },
+    "hero": {
+      "ref": "NF-SVC-2024-REV2",
+      "module": "MODULE // MACHINING CAPABILITIES",
+      "subtitle": "Precision component manufacturing for extreme vacuum, vibration, and thermal load environments. AS9100D and NADCAP certified.",
+      "headline": "Orbital\nPrecision",
+      "services": {
+        "cnc": "CNC Turning — ±0.005 mm",
+        "fiveAxis": "5-Axis Milling — ±0.003 mm",
+        "grinding": "Surface Grinding — Ra 0.1 μm",
+        "edm": "Electrical Discharge Machining — Ra 0.05 μm"
+      }
+    },
+    "bento": {
+      "sectionLabel": "OPERATIONAL CAPABILITIES",
+      "status": "ALL PROCESSES ACTIVE",
+      "cnc": {
+        "tag": "SVC-001 // CNC-TURN",
+        "title": "CNC Turning",
+        "subtitle": "High-precision cylindrical component turning in aerospace alloys and refractory metals for orbital environments.",
+        "materialLabel": "PRIMARY ALLOYS",
+        "extraLabel": "WORK ENVELOPE",
+        "specs": [
+          "Multi-axis CNC lathe with Y-axis and sub-spindle",
+          "Zeiss CMM in-process measurement per batch",
+          "Surface finish Ra down to 0.4 μm without polishing",
+          "Cryogenic machining available for Ti and Inconel"
+        ]
+      },
+      "fiveAxis": {
+        "tag": "SVC-002 // 5AX-MILL",
+        "title": "5-Axis Milling",
+        "subtitle": "Complex geometries in a single setup. Deep cavities, ruled surfaces, and compound angles without repositioning.",
+        "materialLabel": "ALLOYS AND COMPOSITES",
+        "specs": [
+          "Travel X/Y/Z: 1200 × 800 × 600 mm",
+          "Universal head A/C ±115°",
+          "Full CAM simulation pre-cut (VERICUT)"
+        ]
+      },
+      "grinding": {
+        "tag": "SVC-003 // GRIND",
+        "title": "Grinding",
+        "subtitle": "Flat, cylindrical, and profiled surface finishing with ultra-fine flatness and roughness control.",
+        "toleranceLabel": "SURFACE ROUGHNESS",
+        "material": "Hardened steels · Technical ceramics · Carbides",
+        "materialLabel": "SUPPORTED MATERIALS",
+        "extraLabel": "DIMENSIONAL TOLERANCE",
+        "specs": [
+          "Flatness guaranteed < 0.002 mm/m",
+          "Profile grinding with continuous CNC dressing",
+          "Table thermal control for dimensional stability"
+        ]
+      },
+      "edm": {
+        "tag": "SVC-004 // EDM",
+        "title": "Electrical Discharge Machining",
+        "subtitle": "Material removal by electrical discharge in extreme-hardness alloys. Geometries impossible by conventional machining.",
+        "toleranceLabel": "MINIMUM ROUGHNESS",
+        "materialLabel": "HARD / REFRACTORY MATERIALS",
+        "extraLabel": "POSITIONAL TOLERANCE",
+        "specs": [
+          "Wire-cut EDM and die-sinking EDM",
+          "Maximum cavity depth: 400 mm",
+          "Graphite and copper-tungsten electrodes in stock",
+          "Dielectric fluid with 1 μm filtration"
+        ]
+      },
+      "stats": {
+        "parts": {
+          "label": "PARTS DELIVERED / YEAR",
+          "unit": "UNITS"
+        },
+        "uptime": {
+          "label": "MACHINE AVAILABILITY",
+          "unit": "% UPTIME"
+        },
+        "certs": {
+          "label": "PRIMARY CERTIFICATION",
+          "unit": "AEROSPACE"
+        }
+      }
+    },
+    "specs": {
+      "sectionLabel": "COMPARATIVE TECHNICAL SPECIFICATIONS",
+      "headline": "Process\nData",
+      "description": "Reference operational parameters by process. Tolerance and roughness values based on ISO 2768, ISO 1302, and ASME Y14.5 standards. Final specifications depend on material, geometry, and batch volume.",
+      "certTag": "CERT_STATUS // VALID",
+      "tableTitle": "CAPABILITIES MATRIX — LIVE READOUT",
+      "table": {
+        "tolerance": "TOLERANCE",
+        "roughness": "ROUGHNESS (Ra)",
+        "maxDim": "MAX DIMENSION",
+        "materials": "MATERIALS",
+        "spindle": "SPINDLE SPEED",
+        "axes": "AXES",
+        "coolant": "COOLANT",
+        "inspection": "INSPECTION",
+        "headers": {
+          "param": "PARAMETER",
+          "cnc": "CNC TURN",
+          "fiveAxis": "5-AXIS",
+          "grinding": "GRINDING",
+          "edm": "EDM"
+        }
+      },
+      "gauges": {
+        "label": "MATERIAL PERFORMANCE LIMITS",
+        "tensile": "TENSILE STRENGTH (Inconel 718)",
+        "hardness": "MAX HARDNESS (EDM / HRC)",
+        "temp": "SERVICE TEMP (Ti-6Al-4V / K)",
+        "flatness": "FLATNESS (Grinding / mm·m⁻¹)"
+      },
+      "envLabel": "MACHINING ENVIRONMENTAL CONDITIONS",
+      "env": {
+        "vacuum": "VACUUM (CHAMBER)",
+        "vibration": "VIBRATION ISO",
+        "temp": "TEMPERATURE",
+        "cleanroom": "CLEANROOM"
+      },
+      "envNote": "Active environmental control 24/7. Automatic thermal compensation via temperature probe integrated with machine-tool PLC."
+    },
+    "cta": {
+      "badge": "INITIATE TECHNICAL REQUEST",
+      "headline": "Request\nMission\nQuote",
+      "description": "Submit specification files (STEP, DWG, PDF) and tolerance requirements. Our team returns a detailed technical proposal within 24 business hours.",
+      "primary": "SUBMIT SPECIFICATION",
+      "secondary": "VIEW USE CASES",
+      "readouts": {
+        "label": "ENGAGEMENT PARAMETERS",
+        "lead": "Lead time",
+        "leadUnit": "BUSINESS DAYS (STANDARD)",
+        "rfd": "RFQ response",
+        "rfdUnit": "TECHNICAL RESPONSE",
+        "nda": "Compliance",
+        "ndaUnit": "ITAR / NDA AVAILABLE"
+      },
+      "footer": {
+        "rev": "CAPABILITIES DOCUMENT"
+      }
+    }
+  },
+
+  "contato": {
+    "meta_title": "Contact — NovaForge Extraplanetary Industries",
+    "meta_description": "Submit your RFQ for orbital precision machining. Response within 48h UTC.",
+    "heading_line1": "TRANSMIT YOUR",
+    "heading_line2": "REQUEST FOR QUOTATION",
+    "subheading": "RFQ reception channel active. Provide complete technical specifications — material, tolerances and deadline — for priority response from the orbital engineering team.",
+    "sidebar_specs": "PROCESS PARAMETERS",
+    "spec_tolerance": "MIN. TOLERANCE",
+    "spec_temp": "MAX. FORGE TEMP.",
+    "spec_pressure": "FORGE PRESSURE",
+    "spec_response": "GUARANTEED RESP.",
+    "sidebar_channel": "SECURE CHANNEL",
+    "sidebar_channel_body": "End-to-end encrypted communications. Project data handled under standard orbital industry NDA.",
+    "sidebar_formats": "ACCEPTED FORMATS"
+  },
+
+  "cartao": {
+    "meta": {
+      "title": "Contact Card — NovaForge Extraplanetary Industries",
+      "description": "Technical identification and contact card for NovaForge operators."
+    },
+    "person": {
+      "name": "Dr. Vega Ostrovsky",
+      "title": "Chief Orbital Machining Engineer",
+      "department": "Forge Division / Main Belt",
+      "email": "v.ostrovsky@novaforge.io",
+      "phone": "+55 11 9 9000-0000",
+      "website": "novaforge.io",
+      "tagline": "Precision at ±0.8 μm in microgravity environments."
+    },
+    "specs": {
+      "strength": {
+        "label": "STRENGTH"
+      },
+      "tolerance": {
+        "label": "TOLERANCE"
+      },
+      "temp": {
+        "label": "OP TEMP"
+      }
+    },
+    "actions": {
+      "download": "↓ Download vCard",
+      "share": "Share",
+      "print": "Print",
+      "flip": "↻ View Back",
+      "flipBack": "↺ View Front",
+      "copied": "URL copied ✓"
+    },
+    "back": {
+      "scan": "SCAN TO CONTACT",
+      "contact": "CONTACT"
+    }
+  }
+
+}

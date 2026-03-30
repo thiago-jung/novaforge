@@ -1,0 +1,628 @@
+{
+  "sys": {
+    "tag": "NOVAFORGE // SYS_ACTIVE",
+    "version": "v4.7.2",
+    "buildId": "NF-ORB-2387",
+    "sector": "CINTURÃO DE ASTEROIDES // SETOR-7G",
+    "clearance": "AUTORIZAÇÃO: CONTRATANTE",
+    "status": {
+      "online": "OPERACIONAL",
+      "standby": "AGUARDANDO",
+      "critical": "CRÍTICO",
+      "offline": "OFFLINE"
+    },
+    "loading": "INICIALIZANDO TELEMETRIA...",
+    "skipToContent": "Ir para o conteúdo"
+  },
+
+  "nav": {
+    "logo": "NOVAFORGE",
+    "logoSub": "INDÚSTRIAS EXTRAPLANETÁRIAS",
+    "links": {
+      "capabilities": "Capacidades",
+      "materials": "Materiais",
+      "process": "Processo",
+      "certifications": "Certificações",
+      "contact": "Contato"
+    },
+    "cta": "Solicitar Especificações",
+    "mobileMenuOpen": "Abrir menu de navegação",
+    "mobileMenuClose": "Fechar menu de navegação"
+  },
+
+  "hero": {
+    "sysTag": "MISSÃO EM CURSO",
+    "missionId": "MISSÃO // NF-2387-DELTA",
+    "headline": "Forja Orbital de Precisão no Cinturão",
+    "headlineSub": "Usinagem de alta tolerância em ambiente de microgravidade para componentes críticos de missão.",
+    "readouts": {
+      "altitude": {
+        "label": "ALTITUDE ORBITAL",
+        "value": "327.000 km",
+        "unit": "km"
+      },
+      "temp": {
+        "label": "FAIXA DE OPERAÇÃO",
+        "value": "4 – 1.873 K",
+        "unit": "K"
+      },
+      "tolerance": {
+        "label": "TOLERÂNCIA MÁX.",
+        "value": "±0,50 μm",
+        "unit": "μm"
+      },
+      "tensile": {
+        "label": "RESISTÊNCIA",
+        "value": "2.400 MPa",
+        "unit": "MPa"
+      }
+    },
+    "cta": {
+      "primary": "Validar Especificações",
+      "secondary": "Ver Capacidades"
+    },
+    "canvas": {
+      "alt": "Visualização wireframe de componente orbital em forja — renderização WebGL carregando",
+      "loading": "RENDERIZANDO MODELO 3D..."
+    }
+  },
+
+  "capabilities": {
+    "sysTag": "MÓDULO // CAP-001",
+    "label": "Capacidades Operacionais",
+    "headline": "Engenharia de componentes onde a margem de erro é zero",
+    "description": "Operando a 327.000 km de qualquer centro de reparo, cada peça produzida pela NovaForge é projetada e usinada com redundância de tolerância e rastreabilidade de lote completa.",
+    "items": {
+      "forging": {
+        "id": "CAP-01",
+        "title": "Forja Orbital de Alta Pressão",
+        "description": "Processos de forja em ambiente de microgravidade eliminam gradientes de tensão residual. Componentes atingem até 2.400 MPa de resistência à tração com microestrutura isotrópica.",
+        "specs": {
+          "pressure": "480 MPa",
+          "temp": "1.450 K",
+          "cycleTime": "38 min/lote"
+        }
+      },
+      "machining": {
+        "id": "CAP-02",
+        "title": "Usinagem de Precisão Submicron",
+        "description": "Centros de usinagem CNC de 7 eixos com compensação térmica ativa. Tolerâncias de ±0,5 μm mantidas por sistemas de retroalimentação laser em tempo real.",
+        "specs": {
+          "tolerance": "±0,50 μm",
+          "surfaceFinish": "Ra 0,04 μm",
+          "axes": "7 eixos"
+        }
+      },
+      "inspection": {
+        "id": "CAP-03",
+        "title": "Inspeção por Tomografia de Raios-X",
+        "description": "Varredura volumétrica completa de cada peça crítica antes do despacho. Detecção de defeitos internos com resolução de 2 μm sem contato ou risco de contaminação.",
+        "specs": {
+          "resolution": "2 μm",
+          "coverage": "100% das peças",
+          "dataRetention": "25 anos"
+        }
+      },
+      "alloys": {
+        "id": "CAP-04",
+        "title": "Processamento de Ligas Exóticas",
+        "description": "Capacidade nativa de processar ligas de tungstênio, Inconel 718, titânio grau 5 e ligas de rênio-molibdênio obtidas in situ do Cinturão.",
+        "specs": {
+          "materials": "14 ligas certificadas",
+          "maxMeltTemp": "3.422 K (W)",
+          "purity": "99,97%"
+        }
+      }
+    }
+  },
+
+  "materials": {
+    "sysTag": "MÓDULO // MAT-002",
+    "label": "Biblioteca de Materiais",
+    "headline": "14 ligas certificadas para ambiente de vácuo e radiação",
+    "description": "Cada material é qualificado segundo protocolos ISO 19443 adaptados para operação extraplanetária. Rastreabilidade completa da origem do minério ao certificado de despacho.",
+    "table": {
+      "headers": {
+        "material": "MATERIAL",
+        "tensile": "RESIST. (MPa)",
+        "tempMax": "T. MÁX. (K)",
+        "density": "DENS. (g/cm³)",
+        "status": "STATUS"
+      },
+      "items": [
+        {
+          "id": "MAT-001",
+          "name": "Inconel 718",
+          "tensile": "1.375",
+          "tempMax": "1.089",
+          "density": "8,19",
+          "status": "ESTOQUE"
+        },
+        {
+          "id": "MAT-002",
+          "name": "Titânio Ti-6Al-4V",
+          "tensile": "1.100",
+          "tempMax": "873",
+          "density": "4,43",
+          "status": "ESTOQUE"
+        },
+        {
+          "id": "MAT-003",
+          "name": "Tungstênio Puro",
+          "tensile": "2.400",
+          "tempMax": "3.422",
+          "density": "19,30",
+          "status": "ESTOQUE"
+        },
+        {
+          "id": "MAT-004",
+          "name": "Rênio-Molibdênio",
+          "tensile": "1.800",
+          "tempMax": "2.890",
+          "density": "18,70",
+          "status": "SOB DEMANDA"
+        },
+        {
+          "id": "MAT-005",
+          "name": "Aço Maraging 350",
+          "tensile": "2.400",
+          "tempMax": "723",
+          "density": "8,00",
+          "status": "ESTOQUE"
+        },
+        {
+          "id": "MAT-006",
+          "name": "Óxido de Berílio",
+          "tensile": "890",
+          "tempMax": "2.725",
+          "density": "3,01",
+          "status": "RESTRITO"
+        }
+      ],
+      "footerNote": "Dados de resistência à temperatura ambiente (293 K). Consulte datasheet completo para propriedades em temperatura de serviço."
+    }
+  },
+
+  "process": {
+    "sysTag": "MÓDULO // PROC-003",
+    "label": "Protocolo de Fabricação",
+    "headline": "Da especificação ao despacho: protocolo de 6 fases sem falha de missão",
+    "description": "Cada ordem de fabricação gera um Dossiê Digital de Missão completo — rastreabilidade de fase, assinaturas de operador, parâmetros de processo e laudos de inspeção.",
+    "phases": {
+      "p01": {
+        "id": "FASE-01",
+        "title": "Validação de Especificação",
+        "description": "Revisão de desenho com tolerâncias GD&T. Análise de elementos finitos para cargas de missão declaradas. Confirmação de disponibilidade de material.",
+        "duration": "24–72 h",
+        "output": "SPEC-LOCK emitido"
+      },
+      "p02": {
+        "id": "FASE-02",
+        "title": "Qualificação de Material",
+        "description": "Amostras de corrida certificadas por composição química (espectrometria) e propriedades mecânicas (tração, dureza, impacto Charpy).",
+        "duration": "12–48 h",
+        "output": "Certificado de Corrida"
+      },
+      "p03": {
+        "id": "FASE-03",
+        "title": "Forja e Tratamento Térmico",
+        "description": "Forja orbital com parâmetros de temperatura e pressão monitorados por telemetria em tempo real. Log completo de ciclo térmico arquivado.",
+        "duration": "2–96 h",
+        "output": "Peça bruta + Log de Forja"
+      },
+      "p04": {
+        "id": "FASE-04",
+        "title": "Usinagem de Precisão",
+        "description": "CNC 7 eixos com compensação térmica ativa. Inspeção em processo a cada 10 μm removidos em áreas críticas.",
+        "duration": "4–240 h",
+        "output": "Peça usinada + Relatório CMM"
+      },
+      "p05": {
+        "id": "FASE-05",
+        "title": "Inspeção Final e NDT",
+        "description": "Tomografia de raios-X volumétrica, inspeção por partículas magnéticas e teste de penetrante por fluorescência. Zero defeitos admissíveis em peças Classe A.",
+        "duration": "8–32 h",
+        "output": "Laudo NDT + Aprovação Final"
+      },
+      "p06": {
+        "id": "FASE-06",
+        "title": "Embalagem e Despacho Orbital",
+        "description": "Embalagem em invólucro de vácuo com atmosfera de argônio. Documentação completa de missão lacrada. Rastreamento de carga até entrega confirmada.",
+        "duration": "4–16 h",
+        "output": "Dossiê Digital de Missão"
+      }
+    }
+  },
+
+  "certifications": {
+    "sysTag": "MÓDULO // CERT-004",
+    "label": "Certificações e Normas",
+    "headline": "Qualificações que definem o padrão para operações além da órbita baixa",
+    "description": "A NovaForge opera sob o mais restritivo conjunto de normas de qualidade para fabricação espacial, com auditorias anuais por organismos independentes.",
+    "items": {
+      "iso9001": {
+        "id": "CERT-001",
+        "code": "ISO 9001:2015",
+        "title": "Sistema de Gestão da Qualidade",
+        "scope": "Fabricação orbital de componentes estruturais e de propulsão",
+        "issuer": "Bureau Veritas",
+        "validUntil": "2026-11"
+      },
+      "iso19443": {
+        "id": "CERT-002",
+        "code": "ISO 19443:2018",
+        "title": "SGQ para Cadeia Nuclear e Espacial",
+        "scope": "Materiais e processos para ambiente de radiação e vácuo",
+        "issuer": "TÜV Rheinland",
+        "validUntil": "2025-08"
+      },
+      "as9100": {
+        "id": "CERT-003",
+        "code": "AS9100 Rev.D",
+        "title": "Qualidade na Indústria Aeroespacial",
+        "scope": "Projeto, desenvolvimento e fabricação de componentes de voo",
+        "issuer": "DNV GL",
+        "validUntil": "2026-03"
+      },
+      "nadcap": {
+        "id": "CERT-004",
+        "code": "NADCAP",
+        "title": "Processos Especiais Aeroespaciais",
+        "scope": "Tratamento térmico, soldagem e ensaios não destrutivos",
+        "issuer": "Performance Review Institute",
+        "validUntil": "2025-12"
+      }
+    },
+    "validUntilLabel": "Válido até",
+    "issuedByLabel": "Emitido por",
+    "downloadLabel": "Baixar Certificado",
+    "auditNote": "Todas as certificações são verificáveis através dos portais dos organismos emissores. Cópias autenticadas disponíveis mediante solicitação."
+  },
+
+  "metrics": {
+    "sysTag": "TELEMETRIA // OPERACIONAL",
+    "label": "Dados de Operação em Tempo Real",
+    "items": {
+      "uptime": {
+        "label": "UPTIME PRODUTIVO",
+        "value": "99,7",
+        "unit": "%",
+        "note": "Últimos 36 meses"
+      },
+      "batchesDelivered": {
+        "label": "LOTES ENTREGUES",
+        "value": "4.218",
+        "unit": "lotes",
+        "note": "Sem falha de missão"
+      },
+      "toleranceAchieved": {
+        "label": "TOLERÂNCIA MANTIDA",
+        "value": "±0,50",
+        "unit": "μm",
+        "note": "Média de produção"
+      },
+      "defectRate": {
+        "label": "TAXA DE DEFEITOS",
+        "value": "0,003",
+        "unit": "%",
+        "note": "Abaixo do limite NADCAP"
+      },
+      "materialsProcessed": {
+        "label": "LIGAS PROCESSADAS",
+        "value": "14",
+        "unit": "tipos",
+        "note": "Todas certificadas"
+      },
+      "orbitalAltitude": {
+        "label": "ALTITUDE DE OPERAÇÃO",
+        "value": "327.000",
+        "unit": "km",
+        "note": "Cinturão de Asteroides"
+      }
+    }
+  },
+
+  "contact": {
+    "sysTag": "MÓDULO // COM-005",
+    "label": "Canal de Comunicação",
+    "headline": "Iniciar solicitação de especificação técnica",
+    "description": "Para projetos com requisitos críticos de missão. Tempo médio de resposta técnica inicial: 4 horas em dias úteis. Reuniões de briefing disponíveis por videoconferência segura.",
+    "form": {
+      "fields": {
+        "company": {
+          "label": "ORGANIZAÇÃO",
+          "placeholder": "Designação da empresa ou agência"
+        },
+        "name": {
+          "label": "OPERADOR RESPONSÁVEL",
+          "placeholder": "Nome completo"
+        },
+        "email": {
+          "label": "ENDEREÇO DE COMUNICAÇÃO",
+          "placeholder": "email@organização.com"
+        },
+        "projectType": {
+          "label": "TIPO DE MISSÃO",
+          "placeholder": "Selecionar categoria",
+          "options": {
+            "structural": "Componente Estrutural",
+            "propulsion": "Sistema de Propulsão",
+            "thermal": "Gerenciamento Térmico",
+            "precision": "Óptica / Precisão",
+            "other": "Outro — detalhar"
+          }
+        },
+        "urgency": {
+          "label": "PRIORIDADE",
+          "options": {
+            "standard": "PADRÃO // 30–90 dias",
+            "priority": "PRIORITÁRIO // 15–30 dias",
+            "critical": "CRÍTICO // < 15 dias"
+          }
+        },
+        "message": {
+          "label": "ESPECIFICAÇÃO PRELIMINAR",
+          "placeholder": "Descreva material, tolerâncias, quantidade e condições de serviço..."
+        }
+      },
+      "submit": "Transmitir Solicitação",
+      "submitting": "TRANSMITINDO...",
+      "successTitle": "SOLICITAÇÃO RECEBIDA",
+      "successMessage": "ID de rastreamento emitido. Retorno técnico em até 4 horas.",
+      "errorMessage": "Falha na transmissão. Verifique conexão e tente novamente."
+    },
+    "channels": {
+      "commsLabel": "CANAIS ALTERNATIVOS",
+      "email": "ops@novaforge.space",
+      "freq": "FREQ. SEGURA // Canal 7-Delta",
+      "responseTime": "Resposta em até 4 h (dias úteis)"
+    }
+  },
+
+  "footer": {
+    "brand": "NOVAFORGE",
+    "brandSub": "INDÚSTRIAS EXTRAPLANETÁRIAS",
+    "tagline": "Forja e usinagem de precisão onde a margem de erro é zero.",
+    "sysStatus": "TODOS OS SISTEMAS OPERACIONAIS",
+    "coordinates": "CINTURÃO DE ASTEROIDES // SETOR-7G // NODO-003",
+    "links": {
+      "privacy": "Privacidade",
+      "terms": "Termos de Uso",
+      "quality": "Política de Qualidade",
+      "safety": "Protocolo de Segurança"
+    },
+    "copyright": "© 2387 NovaForge Indústrias Extraplanetárias. Todos os direitos reservados.",
+    "isoNote": "Certificado ISO 9001 · AS9100 Rev.D · NADCAP"
+  },
+
+  "errors": {
+    "404": {
+      "code": "ERR-404",
+      "title": "SETOR NÃO ENCONTRADO",
+      "description": "O nodo solicitado não está mapeado neste quadrante. Verifique as coordenadas e tente novamente.",
+      "cta": "Retornar ao Painel"
+    },
+    "500": {
+      "code": "ERR-500",
+      "title": "FALHA DE SISTEMA",
+      "description": "Anomalia detectada no módulo de resposta. Equipe técnica notificada. Aguarde reinicialização automática.",
+      "cta": "Tentar Novamente"
+    }
+  },
+
+  "a11y": {
+    "openNavMenu": "Abrir menu de navegação",
+    "closeNavMenu": "Fechar menu de navegação",
+    "langSwitch": "Mudar idioma para inglês",
+    "scrollDown": "Rolar para próxima seção",
+    "externalLink": "Abre em nova aba",
+    "loading": "Carregando conteúdo",
+    "statusOnline": "Sistema operacional",
+    "statusOffline": "Sistema offline"
+  },
+
+  "servicos": {
+    "meta": {
+      "title": "Serviços de Usinagem de Precisão | NovaForge Indústrias Extraplanetárias",
+      "description": "Torneamento CNC, Fresamento 5 Eixos, Retífica e EDM com tolerâncias de até ±0.001 mm para componentes de missão crítica orbital."
+    },
+    "hero": {
+      "ref": "NF-SVC-2024-REV2",
+      "module": "MÓDULO // CAPACIDADES DE USINAGEM",
+      "subtitle": "Produção de componentes de precisão para ambientes de vácuo extremo, vibração e carga térmica. Certificação AS9100D e NADCAP.",
+      "headline": "Precisão\nOrbital",
+      "services": {
+        "cnc": "Torneamento CNC — ±0.005 mm",
+        "fiveAxis": "Fresamento 5 Eixos — ±0.003 mm",
+        "grinding": "Retífica de Superfície — Ra 0.1 μm",
+        "edm": "Eletroerosão (EDM) — Ra 0.05 μm"
+      }
+    },
+    "bento": {
+      "sectionLabel": "CAPACIDADES OPERACIONAIS",
+      "status": "TODOS OS PROCESSOS ATIVOS",
+      "cnc": {
+        "tag": "SVC-001 // CNC-TURN",
+        "title": "Torneamento CNC",
+        "subtitle": "Torneamento de componentes cilíndricos de alta precisão em ligas aeroespaciais e metais refratários para ambientes orbitais.",
+        "materialLabel": "LIGAS PRIMÁRIAS",
+        "extraLabel": "ENVELOPE DE TRABALHO",
+        "specs": [
+          "Torno CNC multi-eixo com eixo-Y e subfuso",
+          "Medição CMM Zeiss in-process a cada lote",
+          "Acabamento superficial Ra até 0.4 μm sem polimento",
+          "Usinagem criogênica disponível para Ti e Inconel"
+        ]
+      },
+      "fiveAxis": {
+        "tag": "SVC-002 // 5AX-MILL",
+        "title": "Fresamento 5 Eixos",
+        "subtitle": "Geometrias complexas em passe único. Cavidades profundas, superfícies ruled e compound angles sem reposicionamento.",
+        "materialLabel": "LIGAS E COMPÓSITOS",
+        "specs": [
+          "Curso X/Y/Z: 1200 × 800 × 600 mm",
+          "Cabeçote universal A/C ±115°",
+          "Simulação CAM completa pré-corte (VERICUT)"
+        ]
+      },
+      "grinding": {
+        "tag": "SVC-003 // GRIND",
+        "title": "Retífica",
+        "subtitle": "Acabamento de superfícies planas, cilíndricas e perfiladas com controle de planeza e rugosidade ultra-fina.",
+        "toleranceLabel": "RUGOSIDADE SUPERFICIAL",
+        "material": "Aços endurecidos · Cerâmicas técnicas · Metal duro",
+        "materialLabel": "MATERIAIS SUPORTADOS",
+        "extraLabel": "TOLERÂNCIA DIMENSIONAL",
+        "specs": [
+          "Planeza garantida < 0.002 mm/m",
+          "Retífica de perfil com dressagem CNC contínua",
+          "Controle térmico de mesa para estabilidade dimensional"
+        ]
+      },
+      "edm": {
+        "tag": "SVC-004 // EDM",
+        "title": "Eletroerosão",
+        "subtitle": "Remoção de material por descarga elétrica em ligas de dureza extrema. Geometrias impossíveis por usinagem convencional.",
+        "toleranceLabel": "RUGOSIDADE MÍNIMA",
+        "materialLabel": "MATERIAIS DUROS / REFRATÁRIOS",
+        "extraLabel": "TOLERÂNCIA POSICIONAL",
+        "specs": [
+          "EDM a fio (wire-cut) e por penetração (die-sink)",
+          "Profundidade máx de cavidade: 400 mm",
+          "Eletrodos de grafite e cobre-tungstênio em estoque",
+          "Fluido dielétrico com filtragem 1 μm"
+        ]
+      },
+      "stats": {
+        "parts": {
+          "label": "PEÇAS ENTREGUES / ANO",
+          "unit": "UNIDADES"
+        },
+        "uptime": {
+          "label": "DISPONIBILIDADE DE MÁQUINA",
+          "unit": "% UPTIME"
+        },
+        "certs": {
+          "label": "CERTIFICAÇÃO PRIMÁRIA",
+          "unit": "AEROESPACIAL"
+        }
+      }
+    },
+    "specs": {
+      "sectionLabel": "ESPECIFICAÇÕES TÉCNICAS COMPARATIVAS",
+      "headline": "Dados de\nProcesso",
+      "description": "Parâmetros operacionais de referência por processo. Valores de tolerância e rugosidade baseados em ISO 2768, ISO 1302 e normas ASME Y14.5. Especificações finais dependem de material, geometria e volume de lote.",
+      "certTag": "CERT_STATUS // VALID",
+      "tableTitle": "MATRIZ DE CAPACIDADES — READOUT EM TEMPO REAL",
+      "table": {
+        "tolerance": "TOLERÂNCIA",
+        "roughness": "RUGOSIDADE (Ra)",
+        "maxDim": "DIM. MÁXIMA",
+        "materials": "MATERIAIS",
+        "spindle": "ROTAÇÃO",
+        "axes": "EIXOS",
+        "coolant": "FLUIDO CORTE",
+        "inspection": "INSPEÇÃO",
+        "headers": {
+          "param": "PARÂMETRO",
+          "cnc": "CNC TURN",
+          "fiveAxis": "5-EIXOS",
+          "grinding": "RETÍFICA",
+          "edm": "EDM"
+        }
+      },
+      "gauges": {
+        "label": "LIMITES DE DESEMPENHO DE MATERIAL",
+        "tensile": "RESIST. TRAÇÃO (Inconel 718)",
+        "hardness": "DUREZA MAX (EDM / HRC)",
+        "temp": "TEMP. SERVIÇO (Ti-6Al-4V / K)",
+        "flatness": "PLANEZA (Retífica / mm·m⁻¹)"
+      },
+      "envLabel": "CONDIÇÕES AMBIENTAIS DE USINAGEM",
+      "env": {
+        "vacuum": "VÁCUO (CÂMARA)",
+        "vibration": "VIBRAÇÃO ISO",
+        "temp": "TEMPERATURA",
+        "cleanroom": "SALA LIMPA"
+      },
+      "envNote": "Controle ambiental ativo 24/7. Compensação térmica automática por sonda de temperatura integrada ao CLP das máquinas-ferramenta."
+    },
+    "cta": {
+      "badge": "INICIAR SOLICITAÇÃO TÉCNICA",
+      "headline": "Solicite\nOrçamento\nde Missão",
+      "description": "Envie os arquivos de especificação (STEP, DWG, PDF) e requisitos de tolerância. Nossa equipe retorna com proposta técnica detalhada em até 24 horas úteis.",
+      "primary": "ENVIAR ESPECIFICAÇÃO",
+      "secondary": "VER CASOS DE USO",
+      "readouts": {
+        "label": "PARÂMETROS DE ENGAJAMENTO",
+        "lead": "Lead time",
+        "leadUnit": "DIAS ÚTEIS (PADRÃO)",
+        "rfd": "RFQ response",
+        "rfdUnit": "RESPOSTA TÉCNICA",
+        "nda": "Compliance",
+        "ndaUnit": "ITAR / NDA DISPONÍVEL"
+      },
+      "footer": {
+        "rev": "DOCUMENTO DE CAPACIDADES"
+      }
+    }
+  },
+
+  "contato": {
+    "meta_title": "Contato — NovaForge Indústrias Extraplanetárias",
+    "meta_description": "Envie sua RFQ para usinagem de precisão orbital. Resposta em até 48h UTC.",
+    "heading_line1": "TRANSMITA SUA",
+    "heading_line2": "SOLICITAÇÃO DE COTAÇÃO",
+    "subheading": "Canal de recepção de RFQ ativo. Forneça especificações técnicas completas — material, tolerâncias e prazo — para resposta prioritária da equipe de engenharia orbital.",
+    "sidebar_specs": "PARÂMETROS DE PROCESSO",
+    "spec_tolerance": "TOLERÂNCIA MÍN.",
+    "spec_temp": "TEMP. FORJA MÁX.",
+    "spec_pressure": "PRESSÃO FORJA",
+    "spec_response": "RESP. GARANTIDA",
+    "sidebar_channel": "CANAL SEGURO",
+    "sidebar_channel_body": "Comunicações criptografadas ponto-a-ponto. Dados de projeto tratados sob NDA padrão da indústria orbital.",
+    "sidebar_formats": "FORMATOS ACEITOS"
+  },
+
+  "cartao": {
+    "meta": {
+      "title": "Cartão de Contato — NovaForge Indústrias Extraplanetárias",
+      "description": "Cartão de identificação técnica e contato do operador NovaForge."
+    },
+    "person": {
+      "name": "Dra. Vega Ostrovsky",
+      "title": "Engenheira-Chefe de Usinagem Orbital",
+      "department": "Divisão de Forja / Cinturão Principal",
+      "email": "v.ostrovsky@novaforge.io",
+      "phone": "+55 11 9 9000-0000",
+      "website": "novaforge.io",
+      "tagline": "Precisão a ±0.8 μm em ambiente de microgravidade."
+    },
+    "specs": {
+      "strength": {
+        "label": "RESIST"
+      },
+      "tolerance": {
+        "label": "TOLERÂNCIA"
+      },
+      "temp": {
+        "label": "OP TEMP"
+      }
+    },
+    "actions": {
+      "download": "↓ Baixar vCard",
+      "share": "Compartilhar",
+      "print": "Imprimir",
+      "flip": "↻ Ver Verso",
+      "flipBack": "↺ Ver Frente",
+      "copied": "URL copiada ✓"
+    },
+    "back": {
+      "scan": "ESCANEAR PARA CONTATO",
+      "contact": "CONTATO"
+    }
+  }
+
+
+
+}

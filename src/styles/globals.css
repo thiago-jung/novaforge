@@ -1,0 +1,373 @@
+/*
+ * NovaForge — globals.css
+ * Tailwind CSS v4 + CSS Custom Properties
+ *
+ * Ordem:
+ *   1. @import Tailwind
+ *   2. @theme   — tokens nativos do Tailwind v4
+ *   3. :root    — custom properties brutas
+ *   4. Base     — reset e defaults de documento
+ *   5. Utilities — classes utilitárias customizadas
+ *   6. Components — padrões de componente sem JS
+ */
+
+@import "tailwindcss";
+
+/* ─── 1. @theme — Tailwind v4 Design Tokens ─────────────────────────────── */
+
+@theme {
+  /* Cores */
+  --color-void:       #05060A;
+  --color-graphite:   #1A1D24;
+  --color-hull:       #2C3240;
+  --color-grid:       #1E2230;
+
+  --color-cyan:       #00E5FF;
+  --color-cyan-dim:   #00B8CC;
+  --color-magma:      #FF6B1A;
+  --color-magma-dim:  #CC5514;
+
+  --color-text-primary:   #E8EAF0;
+  --color-text-secondary: #8892A4;
+  --color-text-muted:     #4A5568;
+
+  --color-sys-online:  #00FF88;
+  --color-sys-warning: #FFD600;
+  --color-sys-offline: #FF3B3B;
+
+  /* Fontes */
+  --font-display: var(--font-display), system-ui, sans-serif;
+  --font-mono:    var(--font-mono), ui-monospace, "Menlo", monospace;
+  --font-numeric: var(--font-numeric), system-ui, sans-serif;
+
+  /* Espaçamento extra */
+  --spacing-section:    6rem;   /* py-section → 96px */
+  --spacing-section-lg: 8rem;   /* py-section-lg → 128px */
+
+  /* Bordas */
+  --radius-none: 0px;
+  --radius-sm:   2px;
+  --radius-md:   4px;
+
+  /* Sombras / Glows */
+  --shadow-cyan-sm: 0 0 8px rgba(0, 229, 255, 0.15);
+  --shadow-cyan-md: 0 0 20px rgba(0, 229, 255, 0.15), 0 0 40px rgba(0, 229, 255, 0.30);
+  --shadow-magma-sm: 0 0 8px rgba(255, 107, 26, 0.15);
+
+  /* Animações */
+  --ease-data-in:  cubic-bezier(0.0, 0.0, 0.2, 1.0);
+  --ease-data-out: cubic-bezier(0.4, 0.0, 1.0, 1.0);
+
+  --animate-pulse-cyan: pulse-cyan 2.4s ease-in-out infinite;
+  --animate-pulse-magma: pulse-magma 1.6s ease-in-out infinite;
+  --animate-flicker: flicker 0.6s linear forwards;
+  --animate-scan-x: scan-x 3s linear infinite;
+}
+
+/* ─── 2. :root — CSS Custom Properties brutas ──────────────────────────── */
+
+:root {
+  /* Backgrounds */
+  --bg-void:      #05060A;
+  --bg-graphite:  #1A1D24;
+
+  /* Borders */
+  --border-hull:  #2C3240;
+  --border-grid:  #1E2230;
+
+  /* Brand */
+  --cyan:         #00E5FF;
+  --cyan-dim:     #00B8CC;
+  --cyan-glow:    rgba(0, 229, 255, 0.15);
+  --cyan-glow-strong: rgba(0, 229, 255, 0.30);
+  --magma:        #FF6B1A;
+  --magma-dim:    #CC5514;
+  --magma-glow:   rgba(255, 107, 26, 0.15);
+
+  /* Text */
+  --text-primary:   #E8EAF0;
+  --text-secondary: #8892A4;
+  --text-muted:     #4A5568;
+
+  /* System status */
+  --sys-online:  #00FF88;
+  --sys-warning: #FFD600;
+  --sys-offline: #FF3B3B;
+
+  /* Grid HUD */
+  --grid-line-color: #1E2230;
+  --grid-line-width: 1px;
+  --grid-size: 48px;
+}
+
+/* ─── 3. @keyframes ─────────────────────────────────────────────────────── */
+
+@keyframes pulse-cyan {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+@keyframes pulse-magma {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+@keyframes flicker {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }
+  20%  { opacity: 0.4; }
+  40%  { opacity: 1; }
+  60%  { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+@keyframes scan-x {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100vw); }
+}
+
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ─── 4. Base — Reset e defaults de documento ───────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Previne flash branco em navegação */
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-void);
+  min-height: 100dvh;
+  overflow-x: hidden;
+  /* Grid de fundo sutil — HUD aesthetic */
+  background-image:
+    linear-gradient(var(--grid-line-color) var(--grid-line-width), transparent var(--grid-line-width)),
+    linear-gradient(90deg, var(--grid-line-color) var(--grid-line-width), transparent var(--grid-line-width));
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: 0 0;
+}
+
+/* Scrollbar estilo HUD */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-graphite);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-hull);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan-dim);
+}
+
+/* Seleção de texto */
+::selection {
+  background-color: var(--cyan-glow-strong);
+  color: var(--cyan);
+}
+
+/* Focus ring acessível no estilo HUD */
+:focus-visible {
+  outline: 1px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* Imagens */
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links sem estilo padrão */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ─── 5. Utilities — classes customizadas ───────────────────────────────── */
+
+/* Famílias de fonte */
+.font-display { font-family: var(--font-display), system-ui, sans-serif; }
+.font-mono    { font-family: var(--font-mono), ui-monospace, monospace; }
+.font-numeric { font-family: var(--font-numeric), system-ui, sans-serif; }
+
+/* Cores de texto semânticas */
+.text-cyan        { color: var(--cyan); }
+.text-cyan-dim    { color: var(--cyan-dim); }
+.text-magma       { color: var(--magma); }
+.text-magma-dim   { color: var(--magma-dim); }
+.text-primary     { color: var(--text-primary); }
+.text-secondary   { color: var(--text-secondary); }
+.text-muted-nf    { color: var(--text-muted); }
+
+/* Backgrounds */
+.bg-void      { background-color: var(--bg-void); }
+.bg-graphite  { background-color: var(--bg-graphite); }
+
+/* Bordas — regra: graphite SEMPRE com hull */
+.border-hull  { border-color: var(--border-hull); }
+.border-grid  { border-color: var(--border-grid); }
+.border-cyan  { border-color: var(--cyan); }
+.border-magma { border-color: var(--magma); }
+
+/* Painéis graphite com borda hull obrigatória */
+.panel-graphite {
+  background-color: var(--bg-graphite);
+  border: 1px solid var(--border-hull);
+}
+
+/* Glows */
+.glow-cyan    { box-shadow: var(--shadow-cyan-sm); }
+.glow-cyan-md { box-shadow: var(--shadow-cyan-md); }
+.glow-magma   { box-shadow: var(--shadow-magma-sm); }
+
+/* Animações de status */
+.animate-pulse-cyan  { animation: var(--animate-pulse-cyan); }
+.animate-pulse-magma { animation: var(--animate-pulse-magma); }
+.animate-flicker     { animation: var(--animate-flicker); }
+
+/* Cursor piscante de terminal */
+.cursor-blink::after {
+  content: "_";
+  animation: blink-cursor 1s step-end infinite;
+  color: var(--cyan);
+}
+
+/* Linha de scan horizontal (decorativa) */
+.scan-line {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.scan-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--cyan-glow),
+    var(--cyan),
+    var(--cyan-glow),
+    transparent
+  );
+  animation: var(--animate-scan-x);
+}
+
+/* ─── 6. Components — Padrões sem JS ────────────────────────────────────── */
+
+/* Tag de sistema HUD */
+.sys-tag {
+  font-family: var(--font-numeric), system-ui, sans-serif;
+  font-size: 0.625rem;  /* 10px */
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+/* Label de módulo / seção */
+.module-label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.6875rem; /* 11px */
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* Valor de readout numérico */
+.readout-value {
+  font-family: var(--font-numeric), system-ui, sans-serif;
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+/* Status dot */
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-dot[data-status="online"]   { background-color: var(--sys-online);  animation: var(--animate-pulse-cyan); }
+.status-dot[data-status="standby"]  { background-color: var(--sys-warning); }
+.status-dot[data-status="critical"] { background-color: var(--magma);       animation: var(--animate-pulse-magma); }
+.status-dot[data-status="offline"]  { background-color: var(--sys-offline); }
+
+/* Linha de grid visível de 1px */
+.grid-line-h {
+  height: 1px;
+  background-color: var(--border-grid);
+  transform-origin: left;
+}
+
+.grid-line-v {
+  width: 1px;
+  background-color: var(--border-grid);
+  transform-origin: top;
+}
+
+/* Skip to content acessível */
+.skip-to-content {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.5rem 1rem;
+  background-color: var(--cyan);
+  color: var(--bg-void);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: top 0.2s var(--ease-data-in);
+}
+
+.skip-to-content:focus {
+  top: 1rem;
+}
+
+/* Redução de movimento — respeita preferência do sistema */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  body {
+    background-image: none;
+  }
+}
